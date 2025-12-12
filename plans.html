@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>البرامج الغذائية | مركز الأكل الصحي</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        body {
+            margin: 0;
+            background: #f7f7f7;
+            color: #1b2b1b;
+            font-family: 'Tajawal', sans-serif;
+        }
+
+
+
+        .container {
+            width: 92%;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+
+        .page-header {
+            text-align: center;
+            padding: 40px 10px;
+        }
+
+        .page-header h1 {
+            font-size: 28px;
+            color: #2E7D32;
+            margin-bottom: 10px;
+        }
+
+        .page-header p {
+            color: #444;
+            font-size: 17px;
+        }
+
+        .plans-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 18px;
+            margin-top: 30px;
+        }
+
+        .plan-card {
+            background: #ffffff;
+            border-radius: 14px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.06);
+            transition: 0.25s ease;
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+        }
+
+        .plan-card:hover {
+            transform: translateY(-6px);
+        }
+
+        .plan-img {
+            width: 100%;
+            height: 160px;
+            object-fit: cover;
+        }
+
+        .plan-content {
+            padding: 18px;
+            flex: 1;
+        }
+
+        .plan-title {
+            font-size: 20px;
+            color: #2E7D32;
+            margin-bottom: 8px;
+        }
+
+        .plan-desc {
+            font-size: 15px;
+            color: #555;
+            margin-bottom: 15px;
+            line-height: 1.6;
+        }
+
+        .plan-card .btn {
+            display: block;
+            background: #2E7D32;
+            color: #ffffff;
+            padding: 10px 16px;
+            border-radius: 10px;
+            text-decoration: none;
+            font-weight: 600;
+            margin: 0 18px 18px;
+            text-align: center;
+        }
+
+        .plan-card .btn:hover {
+            background: #256628;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            padding: 20px 0;
+            color: #666;
+            font-size: 14px;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="Index.html"><img src="Images/image_2025.png" alt="Logo" width="80px"
+                    style="border-radius: 48px;"></a>
+            <div class="logo">
+
+                <div class="logo-text">
+
+                    <h1>مركز الأكل الصحي</h1>
+                    <p class="eng">Healthy Food Center</p>
+                </div>
+            </div>
+
+            <nav class="main-nav">
+                <a href="index.html">الرئيسية</a>
+                <a href="index.html#Services">خدماتنا</a>
+                <a href="about.html">من نحن</a>
+                <a href="contact.html">تواصل معنا</a>
+            </nav>
+        </div>
+    </header>
+
+
+    <section class="page-header">
+        <h1>البرامج الغذائية</h1>
+        <p>اختر خطة غذائية تناسب هدفك — سواء كان إنقاص وزن، بناء عضل، أو تحسين صحتك اليومية.</p>
+    </section>
+
+    <div class="container">
+
+        <div class="plans-grid">
+
+            <div class="plan-card">
+                <img class="plan-img" src="images/19.png" alt="النظام الغذائي المدعّم بالنشاط للأطفال">
+                <div class="plan-content">
+                    <h3 class="plan-title">النظام الغذائي المدعّم بالنشاط للأطفال</h3>
+                    <p class="plan-desc">يركز على تناول الأطعمة التي تدعم النمو والتطور بشكل صحي، مثل البروتينات والدهون
+                        الصحية، لتعزيز الطاقة والنشاط البدني بشكل متوازن.</p>
+                </div>
+                <a class="btn" href="#">اطّلع على التفاصيل</a>
+            </div>
+
+            <div class="plan-card">
+                <img class="plan-img" src="images/20.png" alt="النظام الغذائي لبناء العضلات">
+                <div class="plan-content">
+                    <h3 class="plan-title">النظام الغذائي لبناء العضلات</h3>
+                    <p class="plan-desc">يركز على زيادة البروتينات لتطوير العضلات، مع تناول كربوهيدرات لتوفير الطاقة
+                        ودهون صحية للتعافي.</p>
+                </div>
+                <a class="btn" href="#">اطّلع على التفاصيل</a>
+            </div>
+
+            <div class="plan-card">
+                <img class="plan-img" src="images/21.png" alt="النظام الغذائي الصحي للقلب">
+                <div class="plan-content">
+                    <h3 class="plan-title">النظام الغذائي الصحي للقلب</h3>
+                    <p class="plan-desc">يركز على الأطعمة التي تحسن صحة القلب مثل الأسماك الدهنية، الخضروات، والدهون
+                        الصحية.</p>
+                </div>
+                <a class="btn" href="#">اطّلع على التفاصيل</a>
+            </div>
+
+            <div class="plan-card">
+                <img class="plan-img" src="images/22.png" alt="النظام الغذائي لدعم العظام والمفاصل">
+                <div class="plan-content">
+                    <h3 class="plan-title">النظام الغذائي لدعم العظام والمفاصل</h3>
+                    <p class="plan-desc">يحتوي على الكالسيوم وفيتامين د لتقوية العظام والمفاصل، مع الألبان والخضروات
+                        الورقية.</p>
+                </div>
+                <a class="btn" href="#">اطّلع على التفاصيل</a>
+            </div>
+
+            <div class="plan-card">
+                <img class="plan-img" src="images/23.png" alt="النظام الغذائي للعدائين">
+                <div class="plan-content">
+                    <h3 class="plan-title">النظام الغذائي للعدائين</h3>
+                    <p class="plan-desc">يوفر طاقة مستدامة من خلال الكربوهيدرات المعقدة والبروتينات لتدريب طويل الأمد.
+                    </p>
+                </div>
+                <a class="btn" href="#">اطّلع على التفاصيل</a>
+            </div>
+
+            <div class="plan-card">
+                <img class="plan-img" src="images/24.png" alt="نظام غذائي لفقدان الوزن">
+                <div class="plan-content">
+                    <h3 class="plan-title">نظام غذائي لفقدان الوزن</h3>
+                    <p class="plan-desc">يحتوي على سعرات حرارية منخفضة مع التركيز على البروتينات والخضروات لدعم فقدان
+                        الوزن.</p>
+                </div>
+                <a class="btn" href="#">اطّلع على التفاصيل</a>
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <footer>
+        © <span id="year"></span> مركز الأكل الصحي — جميع الحقوق محفوظة
+    </footer>
+
+</body>
+
+</html>

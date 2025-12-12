@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>السناكات الصحية | مركز الأكل الصحي</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        body {
+            margin: 0;
+            background: #f7f7f7;
+            color: #1b2b1b;
+            font-family: 'Tajawal', sans-serif;
+        }
+
+
+
+        .container {
+            width: 92%;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+
+        .page-header {
+            text-align: center;
+            padding: 40px 10px;
+        }
+
+        .page-header h1 {
+            font-size: 28px;
+            color: #2E7D32;
+            margin-bottom: 10px;
+        }
+
+        .page-header p {
+            color: #444;
+            font-size: 17px;
+        }
+
+        .plans-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 18px;
+            margin-top: 30px;
+        }
+
+        .plan-card {
+            background: #ffffff;
+            border-radius: 14px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.06);
+            transition: 0.25s ease;
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+        }
+
+        .plan-card:hover {
+            transform: translateY(-6px);
+        }
+
+        .plan-img {
+            width: 100%;
+            height: 160px;
+            object-fit: cover;
+        }
+
+        .plan-content {
+            padding: 18px;
+            flex: 1;
+        }
+
+        .plan-title {
+            font-size: 20px;
+            color: #2E7D32;
+            margin-bottom: 8px;
+        }
+
+        .plan-desc {
+            font-size: 15px;
+            color: #555;
+            margin-bottom: 15px;
+            line-height: 1.6;
+        }
+
+        .plan-card .btn {
+            display: block;
+            background: #2E7D32;
+            color: #ffffff;
+            padding: 10px 16px;
+            border-radius: 10px;
+            text-decoration: none;
+            font-weight: 600;
+            margin: 0 18px 18px;
+            text-align: center;
+        }
+
+        .plan-card .btn:hover {
+            background: #256628;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            padding: 20px 0;
+            color: #666;
+            font-size: 14px;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="Index.html"><img src="Images/image_2025.png" alt="Logo" width="80px"
+                    style="border-radius: 48px;"></a>
+            <div class="logo">
+
+                <div class="logo-text">
+
+                    <h1>مركز الأكل الصحي</h1>
+                    <p class="eng">Healthy Food Center</p>
+                </div>
+            </div>
+
+            <nav class="main-nav">
+                <a href="index.html">الرئيسية</a>
+                <a href="index.html#Services">خدماتنا</a>
+                <a href="about.html">من نحن</a>
+                <a href="contact.html">تواصل معنا</a>
+            </nav>
+        </div>
+    </header>
+
+
+    <section class="page-header">
+        <h1>السناكات الصحية</h1>
+        <p>اختَر وجبات خفيفة مغذية للحفاظ على طاقتك طوال اليوم.</p>
+    </section>
+
+    <div class="container">
+        <div class="plans-grid">
+
+            <div class="plan-card">
+                <img class="plan-img" src="images/13.png" alt="كرات الطاقة بالشوكولاتة">
+                <div class="plan-content">
+                    <h3 class="plan-title">كرات الطاقة بالشوكولاتة</h3>
+                    <p class="plan-desc">سناكات مغذية تحتوي على الشوفان وزبدة الفول السوداني مع شوكولاتة داكنة.</p>
+                </div>
+                <a class="btn" href="#">اطّلع على التفاصيل</a>
+            </div>
+
+            <div class="plan-card">
+                <img class="plan-img" src="images/14.png" alt="بار الزبادي مع الفواكه">
+                <div class="plan-content">
+                    <h3 class="plan-title">بار الزبادي مع الفواكه</h3>
+                    <p class="plan-desc">سناك لذيذ يحتوي على الزبادي والفواكه الطازجة مع مكسرات أو جرانولا.</p>
+                </div>
+                <a class="btn" href="#">اطّلع على التفاصيل</a>
+            </div>
+
+            <div class="plan-card">
+                <img class="plan-img" src="images/15.png" alt="بار الجرانولا">
+                <div class="plan-content">
+                    <h3 class="plan-title">بار الجرانولا</h3>
+                    <p class="plan-desc">سناك صحي يحتوي على خليط من الشوفان والمكسرات والفواكه المجففة.</p>
+                </div>
+                <a class="btn" href="#">اطّلع على التفاصيل</a>
+            </div>
+
+            <div class="plan-card">
+                <img class="plan-img" src="images/16.png" alt="توست زبدة الفول السوداني والموز">
+                <div class="plan-content">
+                    <h3 class="plan-title">توست زبدة الفول السوداني والموز</h3>
+                    <p class="plan-desc">توست بزبدة الفول السوداني والموز، مصدر غني بالطاقة الصحية.</p>
+                </div>
+                <a class="btn" href="#">اطّلع على التفاصيل</a>
+            </div>
+
+            <div class="plan-card">
+                <img class="plan-img" src="images/17.png" alt="الزبادي مع التوت">
+                <div class="plan-content">
+                    <h3 class="plan-title">الزبادي مع التوت</h3>
+                    <p class="plan-desc">سناك خفيف وصحي يحتوي على الزبادي مع التوت الغني بالفيتامينات.</p>
+                </div>
+                <a class="btn" href="#">اطّلع على التفاصيل</a>
+            </div>
+
+            <div class="plan-card">
+                <img class="plan-img" src="images/18.png" alt="شوفان مع الموز">
+                <div class="plan-content">
+                    <h3 class="plan-title">شوفان مع الموز</h3>
+                    <p class="plan-desc">وجبة شوفان مع الموز والعسل، مثالية للطاقة المستدامة.</p>
+                </div>
+                <a class="btn" href="#">اطّلع على التفاصيل</a>
+            </div>
+
+        </div>
+    </div>
+
+    <footer>
+        © <span id="year"></span> مركز الأكل الصحي — جميع الحقوق محفوظة
+    </footer>
+
+</body>
+
+</html>

@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>الوجبات اليومية | مركز الأكل الصحي</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        body {
+            margin: 0;
+            background: #f7f7f7;
+            color: #1b2b1b;
+            font-family: 'Tajawal', sans-serif;
+        }
+
+
+
+        .container {
+            width: 92%;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+
+        .page-header {
+            text-align: center;
+            padding: 40px 10px;
+        }
+
+        .page-header h1 {
+            font-size: 28px;
+            color: #2E7D32;
+            margin-bottom: 10px;
+        }
+
+        .page-header p {
+            color: #444;
+            font-size: 17px;
+        }
+
+        .plans-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 18px;
+            margin-top: 30px;
+        }
+
+        .plan-card {
+            background: #ffffff;
+            border-radius: 14px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.06);
+            transition: 0.25s ease;
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+        }
+
+        .plan-card:hover {
+            transform: translateY(-6px);
+        }
+
+        .plan-img {
+            width: 100%;
+            height: 160px;
+            object-fit: cover;
+        }
+
+        .plan-content {
+            padding: 18px;
+            flex: 1;
+        }
+
+        .plan-title {
+            font-size: 20px;
+            color: #2E7D32;
+            margin-bottom: 8px;
+        }
+
+        .plan-desc {
+            font-size: 15px;
+            color: #555;
+            margin-bottom: 15px;
+            line-height: 1.6;
+        }
+
+        .plan-card .btn {
+            display: block;
+            background: #2E7D32;
+            color: #ffffff;
+            padding: 10px 16px;
+            border-radius: 10px;
+            text-decoration: none;
+            font-weight: 600;
+            margin: 0 18px 18px;
+            text-align: center;
+        }
+
+        .plan-card .btn:hover {
+            background: #256628;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            padding: 20px 0;
+            color: #666;
+            font-size: 14px;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="Index.html"><img src="Images/image_2025.png" alt="Logo" width="80px"
+                    style="border-radius: 48px;"></a>
+            <div class="logo">
+
+                <div class="logo-text">
+
+                    <h1>مركز الأكل الصحي</h1>
+                    <p class="eng">Healthy Food Center</p>
+                </div>
+            </div>
+
+            <nav class="main-nav">
+                <a href="index.html">الرئيسية</a>
+                <a href="index.html#Services">خدماتنا</a>
+                <a href="about.html">من نحن</a>
+                <a href="contact.html">تواصل معنا</a>
+            </nav>
+        </div>
+    </header>
+
+
+
+    <section class="page-header">
+        <h1>الوجبات اليومية</h1>
+        <p>اختر وجباتك اليومية المتوازنة الجاهزة للاستهلاك بسهولة.</p>
+    </section>
+
+    <div class="container">
+
+        <div class="plans-grid">
+
+            <div class="plan-card">
+                <img class="plan-img" src="images/1.png" alt="شاورما دجاج مع الخضار">
+                <div class="plan-content">
+                    <h3 class="plan-title">شاورما دجاج مع الخضار</h3>
+                    <p class="plan-desc">لفائف الشاورما تحتوي على الدجاج المشوي مع خضروات طازجة مثل الخيار والخس، وهي
+                        مصدر جيد للبروتين والألياف لدعم الهضم والصحة العامة.</p>
+                </div>
+                <a class="btn" href="#">اطّلع على التفاصيل</a>
+            </div>
+
+            <div class="plan-card">
+                <img class="plan-img" src="images/2.png" alt="سلطة الخضروات مع البيض المسلوق">
+                <div class="plan-content">
+                    <h3 class="plan-title">سلطة الخضروات مع البيض المسلوق</h3>
+                    <p class="plan-desc">طبق يحتوي على الخضروات المتنوعة مثل الخيار، الطماطم، الملفوف، مع بيض مسلوق، غني
+                        بالبروتينات والألياف والفيتامينات المهمة لصحة الجسم.</p>
+                </div>
+                <a class="btn" href="#">اطّلع على التفاصيل</a>
+            </div>
+
+            <div class="plan-card">
+                <img class="plan-img" src="images/3.png" alt="ساندويش البيض مع الطماطم والخيار">
+                <div class="plan-content">
+                    <h3 class="plan-title">ساندويش البيض مع الطماطم والخيار</h3>
+                    <p class="plan-desc">ساندويش يحتوي على شرائح البيض المسلوق مع الطماطم والخيار، مما يقدّم مزيجًا من
+                        البروتينات والفيتامينات والمعادن.</p>
+                </div>
+                <a class="btn" href="#">اطّلع على التفاصيل</a>
+            </div>
+
+            <div class="plan-card">
+                <img class="plan-img" src="images/4.png" alt="ساندويش الأفوكادو مع البيض">
+                <div class="plan-content">
+                    <h3 class="plan-title">ساندويش الأفوكادو مع البيض</h3>
+                    <p class="plan-desc">يحتوي على الأفوكادو الغني بالدهون الصحية والبيض المسلوق، مما يساعد في تحسين صحة
+                        القلب والشرايين.</p>
+                </div>
+                <a class="btn" href="#">اطّلع على التفاصيل</a>
+            </div>
+
+            <div class="plan-card">
+                <img class="plan-img" src="images/5.png" alt="ساندويش مع البيض والخضار">
+                <div class="plan-content">
+                    <h3 class="plan-title">ساندويش مع البيض والخضار</h3>
+                    <p class="plan-desc">ساندويش يحتوي على البيض والخضروات الطازجة مثل السبانخ والطماطم، مما يساهم في
+                        توفير البروتين والألياف مع الحفاظ على الصحة العامة.</p>
+                </div>
+                <a class="btn" href="#">اطّلع على التفاصيل</a>
+            </div>
+
+            <div class="plan-card">
+                <img class="plan-img" src="images/6.png" alt="سلطة مع المكرونة والخضار">
+                <div class="plan-content">
+                    <h3 class="plan-title">سلطة مع المكرونة والخضار</h3>
+                    <p class="plan-desc">مزيج من المكرونة مع الخضروات الطازجة مثل الخيار والطماطم والفلفل الأحمر، وهو
+                        سناك خفيف وغني بالألياف والفيتامينات.</p>
+                </div>
+                <a class="btn" href="#">اطّلع على التفاصيل</a>
+            </div>
+
+        </div>
+
+    </div>
+
+    <footer>
+        © <span id="year"></span> مركز الأكل الصحي — جميع الحقوق محفوظة
+    </footer>
+
+</body>
+
+</html>

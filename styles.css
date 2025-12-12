@@ -1,0 +1,274 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  background: #f7f7f7;
+  color: #1b2b1b;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-family: 'Tajawal', system-ui, Arial, sans-serif;
+  font-size: 16px;
+}
+
+/* Container */
+.container {
+  width: 94%;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 10px 0;
+}
+
+/* Header */
+.site-header {
+  background: transparent;
+  position: sticky;
+  top: 0;
+  z-index: 30;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.04);
+  background-color: #81C784;
+
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 12px 0;
+}
+
+
+
+/* Nav */
+.main-nav a {
+  margin-left: 16px;
+  text-decoration: none;
+  color: #1b2b1b;
+  font-weight: 500;
+}
+
+.main-nav a:hover {
+  color: #2E7D32;
+}
+
+/* Hero */
+.hero {
+  padding: 48px 0;
+}
+
+.hero-inner {
+  display: flex;
+  gap: 32px;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.hero-text {
+  flex: 1;
+  min-width: 260px;
+}
+
+.hero-image {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.hero-image img {
+  width: 100%;
+  max-width: 360px;
+  border-radius: 12px;
+  object-fit: contain;
+}
+
+
+.btn {
+  display: inline-block;
+  background: #2E7D32;
+  color: #ffffff;
+  margin: 20px 0px;
+  padding: 10px 18px;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: 700;
+  transition: transform 0.22s ease, box-shadow 0.22s ease;
+}
+
+.btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(46, 125, 50, 0.12);
+}
+
+
+.plate {
+  width: 220px;
+  height: 160px;
+  border-radius: 18px;
+  background: linear-gradient(180deg, #F0EAD6, #ffffff);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.06);
+}
+
+.plate .leaf {
+  position: absolute;
+  left: 18px;
+  top: 12px;
+  width: 60px;
+  height: 30px;
+  background: #A5D6A7;
+  border-radius: 30px 10px 30px 10px;
+}
+
+.plate .food {
+  width: 120px;
+  height: 80px;
+  background: #81C784;
+  border-radius: 14px;
+  box-shadow: inset 0 -6px 0 rgba(0, 0, 0, 0.06);
+}
+
+/* Section */
+.section {
+  padding: 36px 0;
+}
+
+.section h3 {
+  font-size: 20px;
+  margin-bottom: 12px;
+  color: #2E7D32;
+}
+
+.lead {
+  color: #444;
+  margin-bottom: 8px;
+}
+
+/* Cards */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 16px;
+  margin-top: 18px;
+}
+
+.card {
+  background: #ffffff;
+  padding: 18px;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.04);
+  transition: transform 0.22s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+}
+
+.card-icon {
+  font-size: 28px;
+  margin-bottom: 8px;
+}
+
+.card h4 {
+  margin-bottom: 6px;
+}
+
+/* Contact */
+.contact-inner {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 60vh;
+}
+
+.contact-form {
+  width: 100%;
+  max-width: 400px;
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.contact p a {
+  color: #2E7D32;
+  text-decoration: none;
+}
+
+.contact-form label {
+  display: flex;
+  flex-direction: column;
+  font-size: 14px;
+  color: #444;
+}
+
+.contact-form input,
+.contact-form textarea {
+  margin-top: 6px;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #e6e6e6;
+  font-family: inherit;
+}
+
+.contact-form textarea {
+  min-height: 80px;
+  resize: vertical;
+}
+
+.contact-form .btn {
+  align-self: flex-start;
+}
+
+/* Footer */
+.site-footer {
+  padding: 16px 0;
+  border-top: 1px solid rgba(0, 0, 0, 0.04);
+  background: transparent;
+}
+
+.site-footer p {
+  font-size: 14px;
+  color: #666;
+  text-align: center;
+}
+
+/* Responsive */
+@media (max-width:720px) {
+  .header-inner {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .hero-inner {
+    flex-direction: column-reverse;
+    align-items: flex-start;
+  }
+
+  .main-nav {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+
+  .plate {
+    width: 200px;
+    height: 140px;
+  }
+}

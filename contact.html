@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>تواصل معنا | مركز الأكل الصحي</title>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="Index.html"><img src="Images/image_2025.png" alt="Logo" width="80px"
+                    style="border-radius: 48px;"></a>
+            <div class="logo">
+
+                <div class="logo-text">
+
+                    <h1>مركز الأكل الصحي</h1>
+                    <p class="eng">Healthy Food Center</p>
+                </div>
+            </div>
+
+            <nav class="main-nav">
+                <a href="index.html">الرئيسية</a>
+                <a href="index.html#Services">خدماتنا</a>
+                <a href="about.html">من نحن</a>
+                <a href="contact.html">تواصل معنا</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <div style="text-align:center; margin-top:20px;">
+            <h3>تواصل معنا</h3>
+            <p>
+                للطلبات واستفسارات الشراكات:
+                <a href="mailto:info@healthycenter.example">info@healthycenter.example</a>
+            </p>
+        </div>
+
+        <section class="section contact">
+            <div class="container contact-inner">
+                <form class="contact-form" onsubmit="event.preventDefault(); alert('تم إرسال الطلب (نموذج تجريبي)');">
+                    <label>
+                        الاسم
+                        <input type="text" placeholder="اسمك" required>
+                    </label>
+                    <label>
+                        الجوال
+                        <input type="tel" placeholder="05xxxxxxxx" required>
+                    </label>
+                    <label>
+                        الرسالة
+                        <textarea placeholder="رسالتك..." required></textarea>
+                    </label>
+                    <button class="btn" type="submit">أرسل</button>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>©️ <span id="year"></span> مركز الأكل الصحي — جميع الحقوق محفوظة</p>
+        </div>
+    </footer>
+</body>
+
+</html>
